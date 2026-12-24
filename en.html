@@ -4,6 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>From idea to solution</title>
+  <link rel="alternate" hreflang="uk" href="https://diim010.github.io/">
+  <link rel="alternate" hreflang="en" href="https://diim010.github.io/en.html">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
@@ -26,7 +28,14 @@
 <div class="header_continner uk-container container">
   <header class="header">
     <div class="title">
-      <h1 class="headline">Dm B.</h1>
+      <h1 class="headline">Dmytro B.</h1>
+    </div>
+    <div class="header__actions">
+      <nav class="lang" aria-label="Site language">
+        <a href="/" lang="uk" hreflang="uk">UA</a>
+        <a href="/en.html" lang="en" hreflang="en" aria-current="page">EN</a>
+      </nav>
+      <a href="#contacts" class="btn">Write to me</a>
     </div>
   </header>
   <div class="header__wrap">
@@ -49,22 +58,22 @@
     <div class="skills">
       <h5 class="subheader">Skills:</h5>
       <ul uk-scrollspy="target: > li; cls: uk-animation-fade; delay: 500">
-        <li>Development of custom themes and plugins</li>
-        <li>Implementation of business logic and functionality</li>
-        <li>Integration with various services</li>
-        <li>SEO, security, speed optimization of your application</li>
+        <li>Development of custom solutions</li>
+        <li>Implementation of business logic</li>
+        <li>AI integration and application</li>
+        <li>Launching and using custom AI models</li>
+        <li>Audits (SEO, security, application speed, and more)</li>
         <li>Implementation, launch, and support of projects</li>
-        <li>Project management</li>
       </ul>
       <ul uk-scrollspy="target: > li; cls: uk-animation-fade; delay: 600">
         <li>Leading developer teams</li>
-        <li>Experience working with various hosting providers (Digital Ocean, Amazon AWS, Azure, Dedicated and Shared Hosting Providers)</li>
         <li>Client interaction and requirements analysis</li>
         <li>Task evaluation and development of optimal solutions according to client requirements</li>
       </ul>
       <h5 class="subheader">Technologies</h5>
       <ul uk-scrollspy="target: > li; cls: uk-animation-fade; delay: 700">
-        <li>WordPress, WooCommerce, Laravel, Opencart</li>
+        <li>PHP, JS, HTML, CSS</li>
+        <li>WordPress, WooCommerce, Laravel, OpenCart</li>
         <li>AI Agents</li>
         <li>Git, CI/CD</li>
         <li>REST API</li>
@@ -75,20 +84,6 @@
     <div class="experiense">
       <h5 class="subheader">Work Experience:</h5>
       <ul>
-        <li>
-          <strong>Freelancer</strong><br>
-          <em>2012–2015</em><br>
-          - Website development for various clients<br>
-          - Creation and optimization of web services<br>
-          - Individual projects using various technologies
-        </li>
-        <li>
-          <strong>Web Developer – Mobikot Web Studio, Moscow</strong><br>
-          <em>2015–2016</em><br>
-          - Development and support of websites for clients<br>
-          - Participation in team projects<br>
-          - Interaction with clients and analysis of their requirements
-        </li>
         <li>
           <strong>Freelancer</strong><br>
           <em>2016–2018</em><br>
@@ -110,7 +105,7 @@
         </li>
         <li>
           <strong>Team Lead – iTop media</strong><br>
-          <em>2021–2022</em><br>
+          <em>2021–2024</em><br>
           - Leading a team of developers<br>
           - Planning and control of technical solutions in projects<br>
           - Mentoring and team development
@@ -118,12 +113,12 @@
         <li>
           <strong>Royakl Foam US</strong><br>
           <em>2025–2026</em><br>
-          - Develope E-Commerce, B2B solutions<br>
+          - Development of e-commerce and B2B solutions
         </li>
       </ul>
       <h5 class="subheader">Education:</h5>
       <ul>
-        <li>Alfred Nobel University<br>Economic Cybernetics<br>2009-2014</li>
+        <li>Alfred Nobel University<br>Economic Cybernetics (AI and neural networks)<br>2009-2014</li>
         <li>LevelUP<br>iOS Mobile Application Development<br>2014-2015</li>
       </ul>
     </div>
@@ -149,11 +144,11 @@
         </div>
         <div class="slide__wrap">
             <div class="cap">
-                <a href="https://www.bsilifestyle.com/" target="_blank">stopcor.org</a>
+                <a href="https://www.bsilifestyle.com/" target="_blank">bsilifestyle.com</a>
                 <h1>BSI</h1>
                <p><b>Task:</b> Develop a website </p>
             </div>
-            <div class="pic"><img src="/img/projects/bsi2.PNG" alt="STOPKOR website" ></div>
+            <div class="pic"><img src="/img/projects/bsi2.PNG" alt="BSI website" ></div>
         </div>
         <div class="slide__wrap">
             <div class="cap">
@@ -250,7 +245,13 @@
     <div class="footer__info">
       <p>Thank you for your attention.</p>
       <p>Best regards,<br>Dmytro Bezsmertny</p>
-      <!-- <a href="#modal-example" class="btn" uk-toggle>Write to me</a> -->
+      <div class="contacts" id="contacts">
+          <h5 class="subheader">Contacts:</h5>
+          <ul>
+              <li>Telegram: <a href="https://t.me/diim_010" target="_blank" rel="noopener">@diim_010</a></li>
+              <li>GitHub: <a href="https://github.com/diim010" target="_blank" rel="noopener">diim010</a></li>
+          </ul>
+      </div>
     </div>
     <div class="footer__about">
       <blockquote>
@@ -260,19 +261,6 @@
   </div>
 </footer>
 
-<!-- This is the modal -->
-<div id="modal-example" uk-modal>
-  <div class="modal uk-modal-dialog uk-modal-body">
-    <form action="" class="modal__form">
-      <h2 class="uk-modal-title">Send message</h2>
-      <label for="name">Name::</label>
-      <input type="text">
-      <label for="message">Message::</label>
-      <textarea name="message" id=""></textarea>
-      <button>Submit</button>
-    </form>
-  </div>
-</div>
 <script src="/libs/js/uikit.min.js"></script>
 <script src="/libs/js/uikit-icons.min.js"></script>
 
