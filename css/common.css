@@ -76,6 +76,42 @@ body {
   margin-bottom: 50px;
 }
 
+.header__actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-left: 40px;
+}
+
+.lang a {
+  padding: 5px;
+  color: #8d96a0;
+}
+
+.lang a[aria-current=page] {
+  color: #07ace4;
+  border-bottom: 1px solid #07ace4;
+}
+
+@media (max-width: 776px) {
+  header.header {
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  .header__actions {
+    margin-left: 0;
+    margin-bottom: 40px;
+  }
+  .header__actions .btn {
+    margin-top: 0;
+    background-color: #0d1117;
+  }
+}
+.contacts {
+  margin-top: 40px;
+}
+
 .slide__wrap .pic {
   height: 70vh;
 }
@@ -385,4 +421,4 @@ button {
   }
 }
 
-/*# sourceMappingURL=common.css.map*/
+/*# sourceMappingURL=common.css.map */
